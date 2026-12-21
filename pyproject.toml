@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "website-ownership-verification"
+version = "1.0.0"
+description = "An educational OSINT tool for collecting public website-to-organization evidence."
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{ name = "Za1ed7" }]
+license = { file = "LICENSE" }
+dependencies = [
+  "requests>=2.31,<3",
+  "beautifulsoup4>=4.12,<5",
+]
+
+[project.optional-dependencies]
+test = ["pytest>=8,<9"]
+
+[project.scripts]
+website-ownership-check = "website_ownership_verification.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
