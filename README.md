@@ -1,5 +1,9 @@
 # Website Ownership Verification
 
+[![Tests](https://github.com/Za1ed7/website-ownership-verification/actions/workflows/tests.yml/badge.svg)](https://github.com/Za1ed7/website-ownership-verification/actions/workflows/tests.yml)
+![CI Python](https://img.shields.io/badge/CI%20Python-3.12-blue?logo=python&logoColor=white)
+[![License](https://img.shields.io/github/license/Za1ed7/website-ownership-verification?label=license)](https://github.com/Za1ed7/website-ownership-verification/blob/main/LICENSE)
+
 **Author:** `Za1ed7`
 **Project type:** Educational OSINT prototype
 **Language:** Python
